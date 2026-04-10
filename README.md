@@ -4,6 +4,10 @@
 
 A modern audio player built with React, Redux Toolkit, and Ant Design.
 
+## 🖼️ Screenshot
+
+![Application Screenshot](./screenshot.png)
+
 ================================================================================
 DESCRIPTION
 ================================================================================
